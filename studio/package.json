@@ -1,6 +1,6 @@
 {
   "name": "verso-studio",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Sanity Studio for Verso: pages built from sections, posts and the site settings.",

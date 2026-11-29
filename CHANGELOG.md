@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 (2026-11-29)
+
+The insert menu shows a picture of every section, grouped under Intro, Content, Proof and Action (grid view, with the
+list view one click away); the pictures are in `studio/static/sections/`. The demo's About page gains a split and a
+media section, so every one of the 19 sections appears somewhere in the demo. Live demo at verso.themes.dev.
+
 ## 1.0.0 (2026-11-29)
 
 First release: a marketing site for Astro and Sanity with a page builder of 19 sections (announcement, header, footer,

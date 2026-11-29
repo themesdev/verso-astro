@@ -5,6 +5,8 @@ every page built from sections in Sanity Studio. Editors add, remove and reorder
 see the page change beside the form in the Presentation tool. The site itself is Astro: every page is built ahead of
 time as a static file on Cloudflare Workers, so Sanity is only asked for content when the site is built or previewed.
 
+**Live demo: [verso.themes.dev](https://verso.themes.dev/)**, this repository as it is, on its demo content.
+
 It is the companion of [Recto](https://github.com/themesdev/recto-astro), our free blog template: the same Studio
 setup, visual editing and deploy, with the sections a marketing site needs on top.
 
@@ -16,9 +18,11 @@ where you'll find more themes and sections for Astro, Next.js and Sanity.
 
 ## What you get
 
-- **A page builder** with 19 sections, each a native `.astro` component and a Sanity object type made from the same
-  definition, so the Studio's fields always match what the component draws. Every section has layouts, a tone (the
-  page ground or a quiet band) and spacing. Give one an anchor to link to it (`/pricing/#questions`).
+- **A page builder** with 19 sections, each a native `.astro` component and a Sanity object type made from the
+  same definition, so the Studio's fields always match what the component draws. The insert menu groups them (intro,
+  content, proof, action) and shows a picture of each, so editors pick a section by how it looks. Every section has
+  layouts, a tone (the page ground or a quiet band) and spacing. Give one an anchor to link to it
+  (`/pricing/#questions`).
 - **Pages**: home, features, pricing, about and blog in the demo. Any page you create in the Studio gets its own
   address (`/<slug>/`) on the next build, with no code to change.
 - **A blog**: a paginated index, posts with a cover, byline, headings, lists, quotes, images with captions, tables and
@@ -200,6 +204,7 @@ studio/                   Sanity Studio (its own app in this workspace)
   sanity.config.ts        the Studio: structure, Presentation, Vision
   presentation.ts         which page shows which document (under /preview/)
   schema/                 generated/ (sections, pages, posts, Site) plus this template's additions in index.ts
+  static/sections/        the insert menu's picture of each section (<type>.webp, 900 × 600)
 frontend/                 the Astro site
   astro.config.mjs        static output, the Cloudflare adapter, @sanity/astro, fonts, the security headers
   wrangler.jsonc          the Worker and its static assets
@@ -248,6 +253,10 @@ Tailwind's own palette and type scale are switched off on purpose.
 **Photos.** The demo photos are AI-generated placeholders: replace them with your own in the Studio. A cover is drawn
 at 16:9 (the files are 1536×864) and a portrait square (128×128). Logos are SVG files 40 pixels high. The Sanity
 CDN serves each at the size it is drawn. After changing the accent colour, run `pnpm favicon` for the icon.
+
+**Insert menu pictures.** `studio/static/sections/` holds a screenshot of each section from the demo, named after its
+type (`heroSection.webp`), 900 × 600. After you change the look, replace them with screenshots of your own site, cut to
+the same size; `insertMenu` in `studio/schema/index.ts` sets the groups and the grid.
 
 **Fonts** are self-hosted from Fontsource (SIL Open Font License) through Astro's font API (`fonts` in
 `frontend/astro.config.mjs`), which preloads them and sizes a fallback font to match. To change one, install its

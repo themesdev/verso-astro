@@ -3,7 +3,9 @@
 //   - every page section gets an optional Anchor, so a link can jump to it (/#product, /pricing/#compare);
 //   - a post's author gets a role and a short bio (the byline and the author box under a post);
 //   - the Site document gets the organisation behind the site (structured data) and an SEO note;
-//   - a Posts section may be left empty: it then shows the newest posts (the site fills it, src/lib/latest.ts).
+//   - a Posts section may be left empty: it then shows the newest posts (the site fills it, src/lib/latest.ts);
+//   - the page builder's insert menu groups the sections and shows a picture of each (static/sections/, screenshots of
+//     the demo; replace them with pictures of your own design).
 import { defineField } from 'sanity';
 import { schemaTypes as generated } from './generated/sanity';
 
@@ -43,7 +45,19 @@ const latestPosts = (f: Field): Field =>
     ? { ...f, description: 'Pick posts to show them in this order, or leave empty for the newest: four for Featured, three for Grid, six for List.', validation: (rule: { max: (n: number) => unknown }) => rule.max(24) }
     : f;
 
+/** The insert menu: the sections under tabs by what they do, each with its picture (static/sections/<type>.webp). */
+const insertMenu = {
+  groups: [
+    { name: 'intro', title: 'Intro', of: ['heroSection', 'pageHeaderSection'] },
+    { name: 'content', title: 'Content', of: ['featuresSection', 'stepsSection', 'splitSection', 'mediaSection', 'contentSection', 'statsSection'] },
+    { name: 'proof', title: 'Proof', of: ['logosSection', 'testimonialsSection', 'teamSection', 'postsSection'] },
+    { name: 'action', title: 'Action', of: ['pricingSection', 'faqSection', 'newsletterSection', 'ctaSection'] },
+  ],
+  views: [{ name: 'grid' as const, previewImageUrl: (type: string) => `/static/sections/${type}.webp` }, { name: 'list' as const }],
+};
+
 function extend(t: Type): Type {
+  if (t.name === 'pageBuilder') return { ...t, options: { ...((t.options as object) ?? {}), insertMenu } };
   if (t.name === 'postsSection') t = { ...t, fields: (t.fields ?? []).map(latestPosts) };
   if (t.type === 'object' && t.name.endsWith('Section') && !SITE_SECTIONS.has(t.name)) return { ...t, fields: [...(t.fields ?? []), anchor as unknown as Field] };
   if (t.name === 'post')
