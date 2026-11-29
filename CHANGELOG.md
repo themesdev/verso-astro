@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (2026-11-29)
+
+Demo content: the About page's split section no longer contradicts itself (a day a month, not two).
+
 ## 1.1.0 (2026-11-29)
 
 The insert menu shows a picture of every section, grouped under Intro, Content, Proof and Action (grid view, with the

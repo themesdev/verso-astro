@@ -1,6 +1,6 @@
 {
   "name": "verso-astro",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "type": "module",
   "description": "Verso: a free marketing-site template for Astro and Sanity with a page builder, by themes.dev. 19 sections, visual editing, demo content, static on Cloudflare Workers.",
