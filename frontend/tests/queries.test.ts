@@ -30,7 +30,7 @@ const PAGES = {
   home: ['heroSection', 'logosSection', 'featuresSection', 'stepsSection', 'statsSection', 'testimonialsSection', 'postsSection', 'faqSection', 'ctaSection'],
   features: ['pageHeaderSection', 'featuresSection', 'stepsSection', 'testimonialsSection', 'featuresSection', 'ctaSection'],
   pricing: ['pageHeaderSection', 'pricingSection', 'faqSection', 'ctaSection'],
-  about: ['pageHeaderSection', 'contentSection', 'statsSection', 'teamSection', 'ctaSection'],
+  about: ['pageHeaderSection', 'contentSection', 'splitSection', 'statsSection', 'mediaSection', 'teamSection', 'ctaSection'],
   blog: ['pageHeaderSection', 'newsletterSection'],
 };
 

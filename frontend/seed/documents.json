@@ -845,23 +845,44 @@
    },
    {
     "_key": "c50a98db66e8",
+    "_type": "splitSection",
+    "eyebrow": "At the front desk",
+    "heading": "Two days a month in someone else’s clinic",
+    "lead": "Each of us spends a day a month at a clinic’s front desk, answering the phone with their team. Most of what we build next starts there.",
+    "points": [
+     "Nine clinics visited this autumn",
+     "Every visit written up for the whole team",
+     "Changes shipped within a month of the visit"
+    ],
+    "image": {
+     "_type": "image",
+     "alt": "A wooden desk by a window with a laptop, a cup and two plants.",
+     "asset": {
+      "_type": "reference",
+      "_ref": "seed-image:/images/posts/the-case-for-a-slower-inbox.webp"
+     }
+    },
+    "variant": "image-end"
+   },
+   {
+    "_key": "8c7c5e6e6ba1",
     "_type": "statsSection",
     "stats": [
      {
       "_type": "stat",
-      "_key": "33f1fa7cf6d1",
+      "_key": "0317d06eeded",
       "value": "2023",
       "label": "founded in Utrecht"
      },
      {
       "_type": "stat",
-      "_key": "0dac99da48a3",
+      "_key": "432cdfed69bc",
       "value": "9",
       "label": "people on the team"
      },
      {
       "_type": "stat",
-      "_key": "a0b72e31f735",
+      "_key": "83b41efeedac",
       "value": "640",
       "label": "clinics"
      }
@@ -871,14 +892,31 @@
     "tone": "muted"
    },
    {
-    "_key": "8c7c5e6e6ba1",
+    "_key": "39d5b9c1a1f2",
+    "_type": "mediaSection",
+    "eyebrow": "The name",
+    "heading": "A plain word for a quiet road",
+    "lead": "Fern for something that grows back every year, way for the route a patient takes from booking to the chair.",
+    "image": {
+     "_type": "image",
+     "alt": "A narrow road winding through autumn hills in morning mist.",
+     "asset": {
+      "_type": "reference",
+      "_ref": "seed-image:/images/posts/why-we-stopped-keeping-a-roadmap.webp"
+     }
+    },
+    "caption": "Our first office looked out on a road like this one.",
+    "variant": "image"
+   },
+   {
+    "_key": "aaa71f95d873",
     "_type": "teamSection",
     "eyebrow": "The team",
     "heading": "Who you will talk to",
     "people": [
      {
       "_type": "person",
-      "_key": "e09235f7c03e",
+      "_key": "1ad02d33a6b1",
       "name": "Abi Okonjo",
       "role": "Engineering",
       "avatar": {
@@ -891,7 +929,7 @@
      },
      {
       "_type": "person",
-      "_key": "c84f6fdcfdbd",
+      "_key": "442d2b8fd389",
       "name": "Tomas Reyes",
       "role": "Design",
       "avatar": {
@@ -906,14 +944,14 @@
     "variant": "grid"
    },
    {
-    "_key": "39d5b9c1a1f2",
+    "_key": "7e952139b29b",
     "_type": "ctaSection",
     "heading": "Talk to us",
     "lead": "A question about your clinic, a demo, or moving from another system: we answer within a working day.",
     "actions": [
      {
       "_type": "sectionAction",
-      "_key": "82e126fa409b",
+      "_key": "4a74ef37d22f",
       "label": "hello@fernway.example",
       "href": "mailto:hello@fernway.example",
       "emphasis": "primary"
