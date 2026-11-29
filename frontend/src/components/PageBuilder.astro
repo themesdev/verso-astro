@@ -1,0 +1,48 @@
+---
+// A page's sections, in order, each drawn by its native .astro component from the section library (src/sections).
+// A block the site doesn't know draws nothing. The anchor set in the Studio arrives as `id`.
+import Hero from '../sections/items/sections/hero/Hero.astro';
+import PageHeader from '../sections/items/sections/page-header/PageHeader.astro';
+import Logos from '../sections/items/sections/logos/Logos.astro';
+import Features from '../sections/items/sections/features/Features.astro';
+import Steps from '../sections/items/sections/steps/Steps.astro';
+import Split from '../sections/items/sections/split/Split.astro';
+import Media from '../sections/items/sections/media/Media.astro';
+import Stats from '../sections/items/sections/stats/Stats.astro';
+import Content from '../sections/items/sections/content/Content.astro';
+import Posts from '../sections/items/sections/posts/Posts.astro';
+import Testimonials from '../sections/items/sections/testimonials/Testimonials.astro';
+import Team from '../sections/items/sections/team/Team.astro';
+import Pricing from '../sections/items/sections/pricing/Pricing.astro';
+import Faq from '../sections/items/sections/faq/Faq.astro';
+import Newsletter from '../sections/items/sections/newsletter/Newsletter.astro';
+import Cta from '../sections/items/sections/cta/Cta.astro';
+import type { SectionBlock } from './sections';
+
+interface Props {
+  sections?: (SectionBlock & { id?: string | null })[] | null;
+}
+
+/** Each page-builder block type and the component that draws it. */
+const COMPONENTS: Record<SectionBlock['_type'], (props: any) => any> = {
+  heroSection: Hero,
+  pageHeaderSection: PageHeader,
+  logosSection: Logos,
+  featuresSection: Features,
+  stepsSection: Steps,
+  splitSection: Split,
+  mediaSection: Media,
+  statsSection: Stats,
+  contentSection: Content,
+  postsSection: Posts,
+  testimonialsSection: Testimonials,
+  teamSection: Team,
+  pricingSection: Pricing,
+  faqSection: Faq,
+  newsletterSection: Newsletter,
+  ctaSection: Cta,
+};
+const blocks = (Astro.props.sections ?? []).map(({ _type, _key, id, ...rest }) => ({ Component: COMPONENTS[_type], key: _key, props: { ...rest, id: id ?? undefined } as any }));
+---
+
+{blocks.map(({ Component, props }) => (Component ? <Component {...props} /> : null))}

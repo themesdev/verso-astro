@@ -1,0 +1,77 @@
+---
+// Features (item.json): heading and a set of features (icon, title, text, link), in columns, in cards, or as a list
+// beside the heading.
+import Icon from '../../../parts/icon/Icon.astro';
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { cn } from '../../../recipes/cn';
+import { featuresClasses } from './shared';
+import { FEATURES_DEFAULTS, type FeaturesContent } from './types';
+import { srcsetAttrs } from '../../../parts/image/responsive';
+
+export interface Props extends FeaturesContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, columns, items, image, numbered, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? FEATURES_DEFAULTS.variant;
+const c = featuresClasses(v, columns ?? FEATURES_DEFAULTS.columns, items.length);
+const hid = headingId(heading, id);
+const align = v === 'split' ? 'start' : v === 'board' || v === 'bento' ? 'split' : 'center';
+---
+
+<section id={id} data-section="features" data-variant={v} data-tone={toneAttr(tone)} data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined} aria-labelledby={hid} class={cn(c.root, className)}>
+  <div class={c.inner}>
+    <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={align} class={c.head} />
+    <ul role="list" class={c.list}>
+      {
+        items.map((item, i) =>
+          v === 'bento' && i === 0 ? (
+            <li class={c.lead}>
+              <div class={c.leadBody}>
+                {item.icon ? (
+                  <span class={c.icon}>
+                    <Icon name={item.icon} size={20} />
+                  </span>
+                ) : null}
+                <h3 class={c.leadTitle}>{item.title}</h3>
+                <p class={c.leadText}>{item.text}</p>
+                {item.link ? (
+                  <a href={item.link.href} class={c.link}>
+                    {item.link.label}
+                    <span class="sr-only">{`, ${item.title}`}</span>
+                  </a>
+                ) : null}
+              </div>
+              {image ? (
+                <div class={c.leadFigure}>
+                  <img src={image.src} {...srcsetAttrs(image, 'twoThirds')} alt={image.alt} width={image.width} height={image.height} class={c.leadImage} loading="lazy" decoding="async" />
+                </div>
+              ) : null}
+            </li>
+          ) : (
+          <li class={c.item}>
+            {v === 'board' && numbered ? <span class={c.index} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span> : null}
+            {item.icon ? (
+              <span class={c.icon}>
+                <Icon name={item.icon} size={20} />
+              </span>
+            ) : null}
+            <div class={c.body}>
+              <h3 class={c.title}>{item.title}</h3>
+              <p class={c.text}>{item.text}</p>
+              {item.link ? (
+                <a href={item.link.href} class={c.link}>
+                  {item.link.label}
+                  <span class="sr-only">{`, ${item.title}`}</span>
+                </a>
+              ) : null}
+            </div>
+          </li>
+          ),
+        )
+      }
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+---
+// A plan's price (Pricing.astro): the amount, its period, and while the switch is on yearly the yearly amount instead.
+import type { pricingClasses } from './shared';
+import type { PricingPlan } from './types';
+
+interface Props {
+  plan: PricingPlan;
+  c: ReturnType<typeof pricingClasses>;
+}
+const { plan, c } = Astro.props;
+---
+
+<div class={c.priceBox}>
+  <p class={c.price}>
+    <span class={c.amount}>
+      {
+        plan.yearlyPrice ? (
+          <>
+            <span class={c.monthlyOnly}>{plan.price}</span>
+            <span class={c.yearlyOnly}>{plan.yearlyPrice}</span>
+          </>
+        ) : (
+          plan.price
+        )
+      }
+    </span>
+    {plan.period ? <span class={c.period}>{plan.period}</span> : null}
+  </p>
+  {plan.yearlyPrice ? <p class={c.billed}><span class={c.monthlyOnly}>Billed monthly</span><span class={c.yearlyOnly}>Billed yearly</span></p> : null}
+</div>

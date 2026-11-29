@@ -1,0 +1,2052 @@
+[
+ {
+  "_id": "siteSettings",
+  "_type": "siteSettings",
+  "announcement": {
+   "_type": "announcementSection",
+   "text": "New: waiting lists now fill a cancelled slot automatically.",
+   "link": {
+    "_type": "sectionLink",
+    "label": "See how",
+    "href": "/features/"
+   },
+   "dismissible": true,
+   "tone": "muted"
+  },
+  "header": {
+   "_type": "headerSection",
+   "brand": {
+    "name": "Fernway",
+    "href": "/"
+   },
+   "links": [
+    {
+     "_type": "sectionLink",
+     "_key": "bcae80d710ea",
+     "label": "Features",
+     "href": "/features/"
+    },
+    {
+     "_type": "sectionLink",
+     "_key": "bf06e4fe2cf0",
+     "label": "Pricing",
+     "href": "/pricing/"
+    },
+    {
+     "_type": "sectionLink",
+     "_key": "a72db41ab164",
+     "label": "Blog",
+     "href": "/blog/"
+    },
+    {
+     "_type": "sectionLink",
+     "_key": "fdb9003c5b46",
+     "label": "About",
+     "href": "/about/"
+    }
+   ],
+   "actions": [
+    {
+     "_type": "sectionAction",
+     "_key": "91a224c185e1",
+     "label": "Start a free trial",
+     "href": "/pricing/",
+     "emphasis": "primary"
+    }
+   ],
+   "variant": "inline"
+  },
+  "footer": {
+   "_type": "footerSection",
+   "brand": {
+    "name": "Fernway",
+    "href": "/",
+    "tagline": "Appointment scheduling for small clinics."
+   },
+   "columns": [
+    {
+     "_type": "column",
+     "_key": "bdf38cf137c4",
+     "title": "Product",
+     "links": [
+      {
+       "_type": "sectionLink",
+       "_key": "448c12bffb94",
+       "label": "Features",
+       "href": "/features/"
+      },
+      {
+       "_type": "sectionLink",
+       "_key": "eb66be97d110",
+       "label": "Pricing",
+       "href": "/pricing/"
+      }
+     ]
+    },
+    {
+     "_type": "column",
+     "_key": "4604c5bb9989",
+     "title": "Company",
+     "links": [
+      {
+       "_type": "sectionLink",
+       "_key": "83e41f32183e",
+       "label": "About",
+       "href": "/about/"
+      },
+      {
+       "_type": "sectionLink",
+       "_key": "2f7eb07afbf0",
+       "label": "Blog",
+       "href": "/blog/"
+      },
+      {
+       "_type": "sectionLink",
+       "_key": "2e6130bbfc74",
+       "label": "RSS feed",
+       "href": "/rss.xml"
+      }
+     ]
+    },
+    {
+     "_type": "column",
+     "_key": "34baeec13f87",
+     "title": "Help",
+     "links": [
+      {
+       "_type": "sectionLink",
+       "_key": "e8e8a1d9e3f3",
+       "label": "Questions",
+       "href": "/pricing/"
+      },
+      {
+       "_type": "sectionLink",
+       "_key": "e9f17c5be399",
+       "label": "Contact",
+       "href": "/about/#contact"
+      }
+     ]
+    }
+   ],
+   "social": [],
+   "legal": "© 2026 Fernway. An invented company: the demo content of Verso, a free template by themes.dev.",
+   "legalLinks": [
+    {
+     "_type": "sectionLink",
+     "_key": "b75fe9917db8",
+     "label": "Privacy",
+     "href": "/privacy/"
+    }
+   ],
+   "variant": "product"
+  },
+  "organisation": {
+   "legalName": "Fernway B.V. (invented)",
+   "email": "hello@fernway.example"
+  }
+ },
+ {
+  "_id": "page.home",
+  "_type": "page",
+  "title": "Fernway: appointment scheduling for small clinics",
+  "slug": {
+   "_type": "slug",
+   "current": "home"
+  },
+  "description": "Online booking, reminders and a shared calendar for clinics with one to twenty practitioners. Fewer no-shows, fewer phone calls.",
+  "sections": [
+   {
+    "_key": "c5ce3d6bd205",
+    "_type": "heroSection",
+    "eyebrow": "For clinics with 1 to 20 practitioners",
+    "heading": "A calendar your whole clinic can trust",
+    "lead": "Patients book online, get a reminder the day before, and move their own appointment when plans change. Your front desk answers fewer calls and the gaps fill themselves.",
+    "actions": [
+     {
+      "_type": "sectionAction",
+      "_key": "27791f439d56",
+      "label": "Start a free trial",
+      "href": "/pricing/",
+      "emphasis": "primary"
+     },
+     {
+      "_type": "sectionAction",
+      "_key": "74bdb09daa18",
+      "label": "See how it works",
+      "href": "/features/",
+      "emphasis": "secondary"
+     }
+    ],
+    "note": "Thirty days free · No card needed",
+    "variant": "centered",
+    "spacing": "roomy"
+   },
+   {
+    "_key": "41b667905b2a",
+    "_type": "logosSection",
+    "heading": "Used every day at clinics like",
+    "logos": [
+     {
+      "_type": "logo",
+      "_key": "b2ecaf1e98e8",
+      "name": "Halvard",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/halvard.svg"
+       }
+      }
+     },
+     {
+      "_type": "logo",
+      "_key": "1c5612fb1923",
+      "name": "Northpine",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/northpine.svg"
+       }
+      }
+     },
+     {
+      "_type": "logo",
+      "_key": "e1ce3016e4c0",
+      "name": "Quillon",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/quillon.svg"
+       }
+      }
+     },
+     {
+      "_type": "logo",
+      "_key": "ce7d12e596ab",
+      "name": "Brightfold",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/brightfold.svg"
+       }
+      }
+     },
+     {
+      "_type": "logo",
+      "_key": "f216d7a5f05a",
+      "name": "Ostra",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/ostra.svg"
+       }
+      }
+     },
+     {
+      "_type": "logo",
+      "_key": "b9056c2ad2c0",
+      "name": "Meadowlark",
+      "image": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/demo/logos/meadowlark.svg"
+       }
+      }
+     }
+    ],
+    "variant": "row",
+    "spacing": "tight"
+   },
+   {
+    "_key": "a2b07cf1eacb",
+    "_type": "featuresSection",
+    "eyebrow": "What it does",
+    "heading": "Everything a small clinic books, in one place",
+    "lead": "Built with physiotherapists, dentists and GP practices. Nothing in it that a clinic of five does not use.",
+    "columns": 3,
+    "items": [
+     {
+      "_type": "feature",
+      "_key": "f902a514c021",
+      "icon": "calendar-clock",
+      "title": "Online booking",
+      "text": "A booking page per practitioner or per treatment, with the times you set. Embed it on your site or share the link."
+     },
+     {
+      "_type": "feature",
+      "_key": "e2ae16a60a8f",
+      "icon": "bell",
+      "title": "Reminders that get answered",
+      "text": "A text and an email the day before. Patients confirm, move or cancel from the message itself."
+     },
+     {
+      "_type": "feature",
+      "_key": "b32cbe3f20f5",
+      "icon": "users",
+      "title": "One shared calendar",
+      "text": "Every practitioner, room and device on one screen, so the front desk sees the whole day at once."
+     },
+     {
+      "_type": "feature",
+      "_key": "399ef4b19365",
+      "icon": "refresh-cw",
+      "title": "Gaps that fill themselves",
+      "text": "When someone cancels, patients on the waiting list get the slot first, in the order they asked."
+     },
+     {
+      "_type": "feature",
+      "_key": "c1c717e66004",
+      "icon": "shield-check",
+      "title": "Patient data in the EU",
+      "text": "Stored in the EU, encrypted, with roles that decide who sees what."
+     },
+     {
+      "_type": "feature",
+      "_key": "f56589138881",
+      "icon": "plug",
+      "title": "Works with what you have",
+      "text": "Calendar sync with Google and Outlook, and an export of everything as a spreadsheet."
+     }
+    ],
+    "variant": "grid",
+    "anchor": "features"
+   },
+   {
+    "_key": "b38d4907d909",
+    "_type": "stepsSection",
+    "eyebrow": "Getting started",
+    "heading": "Set up in a day",
+    "steps": [
+     {
+      "_type": "step",
+      "_key": "e76131b18d19",
+      "title": "Import your calendar",
+      "text": "Upload a spreadsheet of appointments and patients, or connect your Google or Outlook calendar."
+     },
+     {
+      "_type": "step",
+      "_key": "39ad816a1b2f",
+      "title": "Set your hours and treatments",
+      "text": "Opening hours per practitioner, how long each treatment takes, and the buffer between them."
+     },
+     {
+      "_type": "step",
+      "_key": "3e9d01150c40",
+      "title": "Share your booking page",
+      "text": "Put the link on your site, in your email signature and on the voicemail message."
+     }
+    ],
+    "variant": "row",
+    "tone": "muted"
+   },
+   {
+    "_key": "ba9558ed7660",
+    "_type": "statsSection",
+    "stats": [
+     {
+      "_type": "stat",
+      "_key": "92f29846604f",
+      "value": "38%",
+      "label": "fewer no-shows",
+      "detail": "Median across clinics after three months"
+     },
+     {
+      "_type": "stat",
+      "_key": "f5e1d827c53d",
+      "value": "1 day",
+      "label": "to set up",
+      "detail": "For most clinics, import included"
+     },
+     {
+      "_type": "stat",
+      "_key": "e70c5aa537fc",
+      "value": "2 of 3",
+      "label": "appointments booked online",
+      "detail": "After the first six months"
+     }
+    ],
+    "note": "Invented figures for this demo.",
+    "variant": "row"
+   },
+   {
+    "_key": "3449eabb43a6",
+    "_type": "testimonialsSection",
+    "eyebrow": "From clinics",
+    "heading": "What changes at the front desk",
+    "quotes": [
+     {
+      "_type": "quote",
+      "_key": "4a8a49685fea",
+      "quote": "Monday mornings used to be an hour of voicemail. Now most of those people have already moved their own appointment.",
+      "name": "Maren Holt",
+      "role": "Practice manager, physiotherapy"
+     },
+     {
+      "_type": "quote",
+      "_key": "bda39dec438c",
+      "quote": "The waiting list alone pays for it. A cancelled slot is usually taken again within the hour.",
+      "name": "Dr. Felix Amari",
+      "role": "Dentist, two chairs"
+     },
+     {
+      "_type": "quote",
+      "_key": "90140f32c011",
+      "quote": "We switched in a week and nobody needed training. That says enough.",
+      "name": "Lotte Brandt",
+      "role": "GP practice, six practitioners"
+     }
+    ],
+    "variant": "grid",
+    "tone": "muted"
+   },
+   {
+    "_key": "f43350f38d51",
+    "_type": "postsSection",
+    "heading": "From the blog",
+    "link": {
+     "_type": "sectionLink",
+     "label": "All posts",
+     "href": "/blog/"
+    },
+    "posts": [],
+    "variant": "grid"
+   },
+   {
+    "_key": "2e109546c6a4",
+    "_type": "faqSection",
+    "eyebrow": "Questions",
+    "heading": "Before you try it",
+    "items": [
+     {
+      "_type": "question",
+      "_key": "2dd91a12ce53",
+      "question": "Can patients book without an account?",
+      "answer": "Yes. Patients pick a time, give their name, phone number and email, and get a confirmation. An account is optional and only saves them typing next time."
+     },
+     {
+      "_type": "question",
+      "_key": "36b33d3d38f1",
+      "question": "How do reminders work?",
+      "answer": "Fernway sends a text and an email the day before, at a time you choose. Patients can confirm, move or cancel from the message, and the freed slot goes back on the calendar."
+     },
+     {
+      "_type": "question",
+      "_key": "bbaaec2bccb1",
+      "question": "Can we move from our current system?",
+      "answer": "Export your appointments and patients as a spreadsheet and import them in Fernway. We check the first import with you, free, on every plan."
+     }
+    ],
+    "link": {
+     "_type": "sectionLink",
+     "label": "Prices and more questions",
+     "href": "/pricing/"
+    },
+    "variant": "split"
+   },
+   {
+    "_key": "dbe3e9ad1ccf",
+    "_type": "ctaSection",
+    "heading": "Try Fernway with your own calendar",
+    "lead": "Thirty days free, no card. Import your appointments from a spreadsheet or your current system in an afternoon.",
+    "actions": [
+     {
+      "_type": "sectionAction",
+      "_key": "75290826fe4a",
+      "label": "Start a free trial",
+      "href": "/pricing/",
+      "emphasis": "primary"
+     },
+     {
+      "_type": "sectionAction",
+      "_key": "a94a0605e958",
+      "label": "Book a demo",
+      "href": "/about/#contact",
+      "emphasis": "secondary"
+     }
+    ],
+    "note": "Most clinics are set up in a day.",
+    "variant": "panel",
+    "tone": "muted"
+   }
+  ]
+ },
+ {
+  "_id": "page.features",
+  "_type": "page",
+  "title": "Features",
+  "slug": {
+   "_type": "slug",
+   "current": "features"
+  },
+  "description": "Online booking, reminders, a shared calendar, a waiting list and EU data storage: what Fernway does for a small clinic.",
+  "sections": [
+   {
+    "_key": "5ea659182728",
+    "_type": "pageHeaderSection",
+    "eyebrow": "Features",
+    "heading": "Less time on the phone, fewer empty chairs",
+    "lead": "Every feature in Fernway started as a problem a clinic described to us. These are the ones that stayed.",
+    "variant": "centered",
+    "spacing": "roomy"
+   },
+   {
+    "_key": "3f50332ac34d",
+    "_type": "featuresSection",
+    "eyebrow": "Booking",
+    "heading": "Patients book the way they already plan",
+    "lead": "On their phone, in the evening, without calling.",
+    "columns": 2,
+    "items": [
+     {
+      "_type": "feature",
+      "_key": "08f2b1bbe583",
+      "icon": "layout-template",
+      "title": "A page per practitioner",
+      "text": "Each practitioner gets a booking page with their own hours and treatments. One link for the whole clinic works too."
+     },
+     {
+      "_type": "feature",
+      "_key": "94e6a8528aa5",
+      "icon": "timer",
+      "title": "Treatments with their own length",
+      "text": "A first visit can take 45 minutes and a follow-up 20. Buffers keep time for notes between them."
+     },
+     {
+      "_type": "feature",
+      "_key": "8facca2fe782",
+      "icon": "monitor-smartphone",
+      "title": "Made for phones",
+      "text": "Most patients book on a phone. The page loads fast on a weak signal and needs no app."
+     },
+     {
+      "_type": "feature",
+      "_key": "132525b25516",
+      "icon": "globe",
+      "title": "In your patients’ language",
+      "text": "Booking pages and reminders in English, Dutch, German and French."
+     }
+    ],
+    "variant": "cards",
+    "anchor": "booking"
+   },
+   {
+    "_key": "cd2476eed6fd",
+    "_type": "stepsSection",
+    "eyebrow": "Reminders",
+    "heading": "How a reminder turns into a filled slot",
+    "steps": [
+     {
+      "_type": "step",
+      "_key": "a2d4e5a784d4",
+      "title": "The day before",
+      "text": "Fernway sends a text and an email at the time you choose, with the appointment and three buttons."
+     },
+     {
+      "_type": "step",
+      "_key": "74062ef6bf23",
+      "title": "The patient answers",
+      "text": "Confirm, move or cancel. Moving shows the free times; cancelling frees the slot at once."
+     },
+     {
+      "_type": "step",
+      "_key": "1ff8bfed196d",
+      "title": "The waiting list hears first",
+      "text": "Patients who asked for an earlier time get the slot in the order they asked, and the first to accept takes it."
+     }
+    ],
+    "variant": "vertical",
+    "tone": "muted",
+    "anchor": "reminders"
+   },
+   {
+    "_key": "87e3e6669906",
+    "_type": "testimonialsSection",
+    "quotes": [
+     {
+      "_type": "quote",
+      "_key": "41d0ab35f0bf",
+      "quote": "We used to call every patient the day before. Now we only call the few who did not answer the text.",
+      "name": "Maren Holt",
+      "role": "Practice manager, physiotherapy"
+     }
+    ],
+    "variant": "single"
+   },
+   {
+    "_key": "77c2315792f8",
+    "_type": "featuresSection",
+    "eyebrow": "The calendar",
+    "heading": "One screen for the whole day",
+    "columns": 3,
+    "items": [
+     {
+      "_type": "feature",
+      "_key": "9b177411a1b1",
+      "icon": "users",
+      "title": "Practitioners and rooms",
+      "text": "See who is where, and book a room together with a practitioner."
+     },
+     {
+      "_type": "feature",
+      "_key": "1f4b77a5648e",
+      "icon": "lock",
+      "title": "Roles",
+      "text": "Front desk, practitioner or owner: each sees what their work needs."
+     },
+     {
+      "_type": "feature",
+      "_key": "252dd518c4a8",
+      "icon": "file-text",
+      "title": "Exports",
+      "text": "Every appointment and patient as a spreadsheet, whenever you want it."
+     }
+    ],
+    "variant": "grid",
+    "tone": "muted",
+    "anchor": "calendar"
+   },
+   {
+    "_key": "94d0b0242095",
+    "_type": "ctaSection",
+    "heading": "Try Fernway with your own calendar",
+    "lead": "Thirty days free, no card. Import your appointments from a spreadsheet or your current system in an afternoon.",
+    "actions": [
+     {
+      "_type": "sectionAction",
+      "_key": "79c84abdbe19",
+      "label": "Start a free trial",
+      "href": "/pricing/",
+      "emphasis": "primary"
+     },
+     {
+      "_type": "sectionAction",
+      "_key": "67bbb7014fe2",
+      "label": "Book a demo",
+      "href": "/about/#contact",
+      "emphasis": "secondary"
+     }
+    ],
+    "note": "Most clinics are set up in a day.",
+    "variant": "centered"
+   }
+  ]
+ },
+ {
+  "_id": "page.pricing",
+  "_type": "page",
+  "title": "Pricing",
+  "slug": {
+   "_type": "slug",
+   "current": "pricing"
+  },
+  "description": "Fernway costs €29 a month for one practitioner and €25 per practitioner for a clinic, with every feature on every plan. Thirty days free.",
+  "sections": [
+   {
+    "_key": "409ada346005",
+    "_type": "pageHeaderSection",
+    "eyebrow": "Pricing",
+    "heading": "One price per practitioner",
+    "lead": "Every plan has every feature. You pay for the people who take appointments, not for the front desk.",
+    "variant": "centered"
+   },
+   {
+    "_key": "e1dd768b7fa5",
+    "_type": "pricingSection",
+    "heading": "Choose by the size of your clinic",
+    "yearlyNote": "Two months free",
+    "defaultPeriod": "monthly",
+    "plans": [
+     {
+      "_type": "plan",
+      "_key": "9f15c7be9294",
+      "name": "Solo",
+      "description": "One practitioner, one calendar.",
+      "price": "€29",
+      "yearlyPrice": "€24",
+      "period": "per month",
+      "action": {
+       "_type": "sectionAction",
+       "label": "Start a free trial",
+       "href": "/pricing/",
+       "emphasis": "secondary"
+      },
+      "features": [
+       "Online booking",
+       "Text and email reminders",
+       "Waiting list",
+       "200 texts a month"
+      ]
+     },
+     {
+      "_type": "plan",
+      "_key": "d5c9aaf8cf8b",
+      "name": "Clinic",
+      "description": "For two to twenty practitioners.",
+      "price": "€25",
+      "yearlyPrice": "€21",
+      "period": "per practitioner, per month",
+      "featured": true,
+      "badge": "Most clinics",
+      "action": {
+       "_type": "sectionAction",
+       "label": "Start a free trial",
+       "href": "/pricing/",
+       "emphasis": "primary"
+      },
+      "features": [
+       "Everything in Solo",
+       "Shared calendar and rooms",
+       "Roles for the front desk",
+       "300 texts per practitioner"
+      ]
+     },
+     {
+      "_type": "plan",
+      "_key": "2be3c2fcf41d",
+      "name": "Group",
+      "description": "Several locations under one name.",
+      "price": "From €400",
+      "period": "per month",
+      "action": {
+       "_type": "sectionAction",
+       "label": "Talk to us",
+       "href": "/about/#contact",
+       "emphasis": "secondary"
+      },
+      "features": [
+       "Everything in Clinic",
+       "One account for every location",
+       "Reports across locations",
+       "A named contact"
+      ]
+     }
+    ],
+    "note": "Prices without VAT. Extra texts cost €0.06 each.",
+    "variant": "cards",
+    "spacing": "tight"
+   },
+   {
+    "_key": "9c23dcd2ec22",
+    "_type": "faqSection",
+    "eyebrow": "Questions",
+    "heading": "About plans and billing",
+    "items": [
+     {
+      "_type": "question",
+      "_key": "7f495188cd4d",
+      "question": "Can patients book without an account?",
+      "answer": "Yes. Patients pick a time, give their name, phone number and email, and get a confirmation. An account is optional and only saves them typing next time."
+     },
+     {
+      "_type": "question",
+      "_key": "d29644fd5eb8",
+      "question": "How do reminders work?",
+      "answer": "Fernway sends a text and an email the day before, at a time you choose. Patients can confirm, move or cancel from the message, and the freed slot goes back on the calendar."
+     },
+     {
+      "_type": "question",
+      "_key": "3e1af0e6f7f6",
+      "question": "Can we move from our current system?",
+      "answer": "Export your appointments and patients as a spreadsheet and import them in Fernway. We check the first import with you, free, on every plan."
+     },
+     {
+      "_type": "question",
+      "_key": "25c1befd5a0d",
+      "question": "Where is our data stored?",
+      "answer": "In the EU, encrypted at rest and in transit. Each clinic decides who on the team can see patient details."
+     },
+     {
+      "_type": "question",
+      "_key": "17dbe75a0968",
+      "question": "What happens when the trial ends?",
+      "answer": "Nothing is charged unless you choose a plan. Your calendar stays readable for 60 days, so you can export it if you leave."
+     }
+    ],
+    "variant": "stacked",
+    "tone": "muted",
+    "anchor": "questions"
+   },
+   {
+    "_key": "645cd623fde4",
+    "_type": "ctaSection",
+    "heading": "Try Fernway with your own calendar",
+    "lead": "Thirty days free, no card. Import your appointments from a spreadsheet or your current system in an afternoon.",
+    "actions": [
+     {
+      "_type": "sectionAction",
+      "_key": "93ab36e5023b",
+      "label": "Start a free trial",
+      "href": "/pricing/",
+      "emphasis": "primary"
+     },
+     {
+      "_type": "sectionAction",
+      "_key": "6cdff59d2f66",
+      "label": "Book a demo",
+      "href": "/about/#contact",
+      "emphasis": "secondary"
+     }
+    ],
+    "note": "Most clinics are set up in a day.",
+    "variant": "row"
+   }
+  ]
+ },
+ {
+  "_id": "page.about",
+  "_type": "page",
+  "title": "About",
+  "slug": {
+   "_type": "slug",
+   "current": "about"
+  },
+  "description": "Fernway is a small team in Utrecht that makes scheduling software for clinics. Who we are and how we work.",
+  "sections": [
+   {
+    "_key": "b8fb19252a10",
+    "_type": "pageHeaderSection",
+    "eyebrow": "About",
+    "heading": "A small team making one thing well",
+    "lead": "Fernway started in 2023, when a physiotherapist asked us why booking software felt like it was made for hotels.",
+    "variant": "stacked",
+    "spacing": "roomy"
+   },
+   {
+    "_key": "9d1bcdd2f39d",
+    "_type": "contentSection",
+    "eyebrow": "How we work",
+    "heading": "We build for the clinic of five, not the hospital of five thousand",
+    "blocks": [
+     {
+      "_type": "textBlock",
+      "_key": "a2fadc0ec69f",
+      "heading": "Why scheduling",
+      "text": "A missed appointment costs a small clinic a morning’s margin, and most of them still run on the phone. Getting the calendar right is unglamorous and it matters every day."
+     },
+     {
+      "_type": "textBlock",
+      "_key": "6828cd1c5481",
+      "heading": "How we decide",
+      "text": "Every month we visit two clinics and sit at the front desk for a day. What we see there decides what we build next, more than any request list."
+     },
+     {
+      "_type": "textBlock",
+      "_key": "5716a0ac875a",
+      "heading": "What we leave out",
+      "text": "Billing, medical records and marketing tools: other software does them better. Fernway connects to them instead."
+     }
+    ],
+    "variant": "split"
+   },
+   {
+    "_key": "c50a98db66e8",
+    "_type": "statsSection",
+    "stats": [
+     {
+      "_type": "stat",
+      "_key": "33f1fa7cf6d1",
+      "value": "2023",
+      "label": "founded in Utrecht"
+     },
+     {
+      "_type": "stat",
+      "_key": "0dac99da48a3",
+      "value": "9",
+      "label": "people on the team"
+     },
+     {
+      "_type": "stat",
+      "_key": "a0b72e31f735",
+      "value": "640",
+      "label": "clinics"
+     }
+    ],
+    "note": "Invented figures for this demo.",
+    "variant": "band",
+    "tone": "muted"
+   },
+   {
+    "_key": "8c7c5e6e6ba1",
+    "_type": "teamSection",
+    "eyebrow": "The team",
+    "heading": "Who you will talk to",
+    "people": [
+     {
+      "_type": "person",
+      "_key": "e09235f7c03e",
+      "name": "Abi Okonjo",
+      "role": "Engineering",
+      "avatar": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/images/people/abi-okonjo-square.webp"
+       }
+      }
+     },
+     {
+      "_type": "person",
+      "_key": "c84f6fdcfdbd",
+      "name": "Tomas Reyes",
+      "role": "Design",
+      "avatar": {
+       "_type": "image",
+       "asset": {
+        "_type": "reference",
+        "_ref": "seed-image:/images/people/tomas-reyes-square.webp"
+       }
+      }
+     }
+    ],
+    "variant": "grid"
+   },
+   {
+    "_key": "39d5b9c1a1f2",
+    "_type": "ctaSection",
+    "heading": "Talk to us",
+    "lead": "A question about your clinic, a demo, or moving from another system: we answer within a working day.",
+    "actions": [
+     {
+      "_type": "sectionAction",
+      "_key": "82e126fa409b",
+      "label": "hello@fernway.example",
+      "href": "mailto:hello@fernway.example",
+      "emphasis": "primary"
+     }
+    ],
+    "variant": "split",
+    "tone": "muted",
+    "anchor": "contact"
+   }
+  ]
+ },
+ {
+  "_id": "page.blog",
+  "_type": "page",
+  "title": "Blog",
+  "slug": {
+   "_type": "slug",
+   "current": "blog"
+  },
+  "description": "Notes from the Fernway team on building software for small clinics: support, planning, writing and naming.",
+  "sections": [
+   {
+    "_key": "4c3a7cfb8a37",
+    "_type": "pageHeaderSection",
+    "eyebrow": "Blog",
+    "heading": "Notes from the team",
+    "lead": "How we build Fernway, and what clinics teach us along the way.",
+    "variant": "stacked"
+   },
+   {
+    "_key": "cb73b1dd31d3",
+    "_type": "newsletterSection",
+    "eyebrow": "Notes",
+    "heading": "One email a month about running a calmer clinic",
+    "lead": "What we shipped, what we learned from clinics, and one essay from the team. No tracking pixels. Unsubscribe with one click.",
+    "action": "/api/newsletter/",
+    "emailLabel": "Email address",
+    "buttonLabel": "Subscribe",
+    "note": "We never share your address.",
+    "privacy": {
+     "_type": "sectionLink",
+     "label": "How we handle your address",
+     "href": "/privacy/"
+    },
+    "variant": "inline",
+    "tone": "muted",
+    "anchor": "newsletter"
+   }
+  ]
+ },
+ {
+  "_id": "post.a-field-guide-to-naming-things",
+  "_type": "post",
+  "title": "A field guide to naming things",
+  "slug": {
+   "_type": "slug",
+   "current": "a-field-guide-to-naming-things"
+  },
+  "date": "2026-10-14",
+  "excerpt": "Names for a studio, a product or a typeface. The questions I ask before I write a single candidate down, and the tests a name has to pass.",
+  "image": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "seed-image:/images/posts/a-field-guide-to-naming-things.webp"
+   }
+  },
+  "author": {
+   "name": "Tomas Reyes",
+   "role": "Design",
+   "bio": "Tomas designs Fernway's screens and most of its words. Before Fernway he drew typefaces.",
+   "avatar": {
+    "_type": "image",
+    "asset": {
+     "_type": "reference",
+     "_ref": "seed-image:/images/people/tomas-reyes-square.webp"
+    }
+   }
+  },
+  "tags": [
+   "Writing",
+   "Studio"
+  ],
+  "body": [
+   {
+    "_type": "block",
+    "_key": "46bda6368cdb",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "5cf0a872e5ea",
+      "text": "People ask me to name things because I draw letters, and they assume the two are related. They are, a little. A name is something you will see set in type thousands of times, and some names look better set than others. But most of the work happens before anything is drawn.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "7bcb0bcaf945",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "b30b9343da51",
+      "text": "Start with what it does, not what it is",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "d8cf321fb008",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "8776a515540e",
+      "text": "The first page of my notes is never a list of names. It is a list of verbs: what the thing does for the people who use it. A bakery feeds, warms, wakes up a street. A scheduling tool clears, fits, makes room. Verbs lead to images, and images lead to names far more often than adjectives do.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "909f7bfc4b78",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "b67c0ad2bc90",
+      "text": "Write a lot of bad candidates",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "71f1062352b6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "4a60661b723f",
+      "text": "I write at least a hundred candidates, most of them terrible, in one sitting. Editing while writing kills the strange ones, and the strange ones are where the good names hide. The second sitting is for crossing out.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "2a56c1c4b6a6",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "b215ee3215bb",
+      "text": "The tests",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "d7547faa43f9",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "c3b4d492b726",
+      "text": "A name that survives the first cut goes through five tests. It has to pass all of them.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "86f3c69b44c0",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ebb9b9d9ea9e",
+      "text": "Say it on the phone.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "4bdfd6f89ad6",
+      "text": " Can someone who hears it once spell it? If you have to add “with a K”, it costs you every time.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "2a16bd78fbe3",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "5a2b7fbdf4a0",
+      "text": "Set it in type.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "a5cc5129005f",
+      "text": " Lowercase, capitals, small. Some letter combinations crowd or gape. A name with a lot of round letters looks friendly; one with a lot of verticals looks stern.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "b311803db7d6",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ca51981118f9",
+      "text": "Put it in a sentence.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "7571c65e8cd1",
+      "text": " “I bought it at ___.” “We use ___ for that.” A name that only works as a logo fails here.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "306ca29427d9",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "3303608717dc",
+      "text": "Search for it.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "6f7e9c6409c3",
+      "text": " Not for the domain, for the meaning. You want to know what else it already means to people.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "2467041b824d",
+    "style": "normal",
+    "listItem": "number",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "c00ee3c9a3d7",
+      "text": "Wait a week.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "029804718a45",
+      "text": " Names that were exciting on Monday are often embarrassing by Friday. The ones that are still fine are usually the ones that last.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "b0f2034a1540",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "70d21ae198b5",
+      "text": "What to avoid",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "28f76aa4d93e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "91f6ab0bb10c",
+      "text": "Descriptive names feel safe and age badly, because the thing they describe tends to change. Invented words feel distinctive and are hard to remember unless they are short. The names that hold up best are real words used slightly out of place: a word that belongs to another trade, another century, another room.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "c907332abf8a",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "9753392b5b6f",
+      "text": "That is also, more or less, how Fernway got its name: a fern is a plain word, and nobody else in scheduling had used it.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "post.the-case-for-a-slower-inbox",
+  "_type": "post",
+  "title": "The case for a slower inbox",
+  "slug": {
+   "_type": "slug",
+   "current": "the-case-for-a-slower-inbox"
+  },
+  "date": "2026-09-30",
+  "excerpt": "Our team moved from answering mail as it came in to three fixed windows a day. Response times went up a little. Everything else got better.",
+  "image": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "seed-image:/images/posts/the-case-for-a-slower-inbox.webp"
+   }
+  },
+  "author": {
+   "name": "Abi Okonjo",
+   "role": "Engineering",
+   "bio": "Abi leads engineering at Fernway. She is interested in how small teams decide what to do next, and in leaving things out.",
+   "avatar": {
+    "_type": "image",
+    "asset": {
+     "_type": "reference",
+     "_ref": "seed-image:/images/people/abi-okonjo-square.webp"
+    }
+   }
+  },
+  "tags": [
+   "Work"
+  ],
+  "body": [
+   {
+    "_type": "block",
+    "_key": "69febdb84467",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "2e30751d0707",
+      "text": "For a long time our support inbox worked like a smoke alarm. A message came in, someone heard it, and whoever was closest dropped what they were doing to answer. Our median first reply was eleven minutes, and we were proud of it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "4f7f2b0ccf08",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "375dd109cbb4",
+      "text": "We were also tired, and our product was not getting much better.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ba45faf6b203",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "616bf4500049",
+      "text": "What we changed",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "8d4529f2cb26",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "0e96d8e793dd",
+      "text": "In the spring we tried an experiment. The inbox would be read three times a day, at nine, at one and at four. One person per window, on a rota. Outside those windows nobody looked, unless the status page showed an outage.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "db26d6307436",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "5b5060cc8f52",
+      "text": "We told our customers in the footer of every reply: ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "91354412f9e6",
+      "text": "we read mail three times a day, so expect an answer within a few hours",
+      "marks": [
+       "em"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "d7c3623d4ac4",
+      "text": ". Nobody complained about the sentence itself. A few people thanked us for saying it.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e61f8c4f36ed",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "2b90bf19b0b7",
+      "text": "What happened",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "8cd7de2a1b40",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "bca5014d3da0",
+      "text": "The median first reply went from eleven minutes to a little under two hours. That was the cost, and it was smaller than we feared.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "00cac28d0d54",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "59639bb86505",
+      "text": "The gains were harder to measure but easy to feel:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "42a590c667e7",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "f60b464292f7",
+      "text": "Better answers.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "4bcbc0158d07",
+      "text": " Reading twelve messages at once shows you patterns. Three people asking about the same setting is a design problem, not three support tickets.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "23f436eaa761",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "fdfa05840a17",
+      "text": "Fewer follow-ups.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "876ea2a0c1a3",
+      "text": " Replies written with time to think answered the next question too.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "282c954b3f24",
+    "style": "normal",
+    "listItem": "bullet",
+    "level": 1,
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "7f62365dfd7a",
+      "text": "Longer stretches of work.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "162d0df89758",
+      "text": " The people building the product got whole mornings back. Two features that had been “almost done” for months shipped in June.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "a7d3bb6e8625",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "420bd4341c8e",
+      "text": "What we kept fast",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "f087448d3302",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "aa5081ad52c1",
+      "text": "Not everything can wait. Anything that mentions a failed payment, a locked account or a clinic that cannot see its schedule is flagged by a filter and goes to whoever is on call. That is about one message in twenty.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "99b7bafe4a97",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "bf2f6ad9850c",
+      "text": "Would I recommend it?",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "21496392fca8",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "5f524b2c339b",
+      "text": "For a small team, yes. Speed of reply is one thing customers value, but it is rarely the main thing. They mostly want to be answered properly, once. A slower inbox gave us room to do that.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "post.writing-a-changelog-people-read",
+  "_type": "post",
+  "title": "Writing a changelog people read",
+  "slug": {
+   "_type": "slug",
+   "current": "writing-a-changelog-people-read"
+  },
+  "date": "2026-09-02",
+  "excerpt": "Most changelogs are written for the people who made the change. A few rules that turned ours into something customers open on purpose.",
+  "image": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "seed-image:/images/posts/writing-a-changelog-people-read.webp"
+   }
+  },
+  "author": {
+   "name": "Abi Okonjo",
+   "role": "Engineering",
+   "bio": "Abi leads engineering at Fernway. She is interested in how small teams decide what to do next, and in leaving things out.",
+   "avatar": {
+    "_type": "image",
+    "asset": {
+     "_type": "reference",
+     "_ref": "seed-image:/images/people/abi-okonjo-square.webp"
+    }
+   }
+  },
+  "tags": [
+   "Writing",
+   "Work"
+  ],
+  "body": [
+   {
+    "_type": "block",
+    "_key": "74aa90124316",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e856951bb46e",
+      "text": "Our changelog used to be generated from commit messages. It was complete, accurate and read by nobody, including us. Last year we started writing it by hand, once a fortnight. Now it is the most visited page on our site after the login.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "b97d6978c528",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "b8fba36eea42",
+      "text": "Here is what we changed.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "18a2fbd71bf9",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "fb7b0f5c59e7",
+      "text": "Write for the person at the front desk",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "50f2ceb493c0",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "0cdf13541a5e",
+      "text": "Our customers are receptionists and practice managers, not developers. So every entry answers one question: what is different for you now? “Refactored the availability engine” became “Booking a double appointment no longer hides the next free slot.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ce9160342dc1",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "07b353034696",
+      "text": "If a change has no visible effect, it does not go in. We keep a separate, technical log for that.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "96474fabffa9",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ad35521fc20a",
+      "text": "Lead with the best thing",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e053f15148cc",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "14e8190bed0c",
+      "text": "Each release gets one headline: the change most people will notice. Everything else goes below it, grouped as ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "da2ed5a93ddc",
+      "text": "New",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "bcb12d11298a",
+      "text": ", ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "72bc75133adf",
+      "text": "Improved",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "e82e9efead38",
+      "text": " and ",
+      "marks": []
+     },
+     {
+      "_type": "span",
+      "_key": "3d1f99db0dd5",
+      "text": "Fixed",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "ba876b18579a",
+      "text": ". Nobody reads a list of twenty items with equal weight, but almost everyone reads a headline.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "6da7f8cd28eb",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "dd3e3e94ad89",
+      "text": "Show, then explain",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "e748766f2f5c",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "3b2670fad6c6",
+      "text": "One screenshot does more than a paragraph. When a screenshot will not do, a short example will. For the few customers who use our export, we show the actual output:",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "sectionCode",
+    "_key": "e1c38e29ecfb",
+    "language": "csv",
+    "filename": "appointments-2026-09.csv",
+    "code": "date,time,practitioner,patient_ref,duration_min\n2026-09-01,09:00,Dr. Amsel,P-1042,20\n2026-09-01,09:20,Dr. Amsel,P-0877,40"
+   },
+   {
+    "_type": "block",
+    "_key": "2356080c5e19",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "b928b9281a60",
+      "text": "Keep the dates honest",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "88135877c6ee",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ab6f383699bb",
+      "text": "Every entry has the date it shipped, not the date it was planned. If something was rolled out gradually, we say so: “Rolling out this week to all practices.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "d16f7dfc9957",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "db390525f1d9",
+      "text": "Say what went wrong",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "0ba9bd1e7971",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "68c85c0c0749",
+      "text": "When a release breaks something, the fix goes in the changelog with a plain sentence about what happened. Customers trust a changelog that admits mistakes far more than one that only reports progress.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "0985ee63295d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "d8336e8b9b24",
+      "text": "Writing it takes one of us about an hour every two weeks. It is the best hour of support work we do.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "_id": "post.why-we-stopped-keeping-a-roadmap",
+  "_type": "post",
+  "title": "Why we stopped keeping a roadmap",
+  "slug": {
+   "_type": "slug",
+   "current": "why-we-stopped-keeping-a-roadmap"
+  },
+  "date": "2026-08-05",
+  "excerpt": "A public roadmap made promises we could not keep and hid the decisions we actually made. We replaced it with two short lists.",
+  "image": {
+   "_type": "image",
+   "asset": {
+    "_type": "reference",
+    "_ref": "seed-image:/images/posts/why-we-stopped-keeping-a-roadmap.webp"
+   }
+  },
+  "author": {
+   "name": "Abi Okonjo",
+   "role": "Engineering",
+   "bio": "Abi leads engineering at Fernway. She is interested in how small teams decide what to do next, and in leaving things out.",
+   "avatar": {
+    "_type": "image",
+    "asset": {
+     "_type": "reference",
+     "_ref": "seed-image:/images/people/abi-okonjo-square.webp"
+    }
+   }
+  },
+  "tags": [
+   "Work"
+  ],
+  "body": [
+   {
+    "_type": "block",
+    "_key": "413cbf2ffa12",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "f3a8b026dc73",
+      "text": "For two years our product had a public roadmap: three columns, Now, Next and Later, with about forty cards between them. Customers voted on cards. We moved them around every quarter.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "c7f2a34e7051",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "cfeadb18aacd",
+      "text": "In January we took it down. Nobody has asked for it back.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "b20b8d9140d8",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ec33e4d0c7ab",
+      "text": "What was wrong with it",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "eef6598beb89",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "1ec271814ddb",
+      "text": "A roadmap is a list of promises with dates attached, even when the dates are only implied by the column. Every time a card moved from Next back to Later, someone who had voted for it was disappointed, and they were right to be.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "ad7cbede2cc5",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "8847d9cf49e3",
+      "text": "It also hid our real decisions. The roadmap showed what we planned to build. It never showed what we had decided not to build, or why, and that was the information customers needed most.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "4f307068d092",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "ea94832fda37",
+      "text": "What replaced it",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "89393087424e",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "e43d31af3e86",
+      "text": "Two short lists, on one page.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "f5f6f180b4b6",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "3f6e43397b61",
+      "text": "What we are working on.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "a37452439731",
+      "text": " At most three items. Each one says what problem it solves and who asked for it. No dates. When something ships, it moves to the changelog.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "2efbd4683008",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "be7ad8f8a8c2",
+      "text": "What we have decided not to do.",
+      "marks": [
+       "strong"
+      ]
+     },
+     {
+      "_type": "span",
+      "_key": "4f461b9be2f9",
+      "text": " This list is longer, and it is the one people read. Each item has a sentence or two explaining the decision. “We will not build our own video calls: the tools practices already use do this better, and we would rather connect to them.”",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "1365618e8b48",
+    "style": "h2",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "a2e0ce12f65f",
+      "text": "What we learned",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "d17d3d3a6742",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "563090392ed6",
+      "text": "Saying no in public is uncomfortable for about a week. After that it saves time, because the same request stops arriving every month. A few customers left over things on the second list. Many more told us that knowing where we stood made it easier to plan their own work.",
+      "marks": []
+     }
+    ]
+   },
+   {
+    "_type": "block",
+    "_key": "5a7bd055c80d",
+    "style": "normal",
+    "markDefs": [],
+    "children": [
+     {
+      "_type": "span",
+      "_key": "d6cf09301596",
+      "text": "The votes are gone too. We still listen to every request. We just stopped pretending that counting them was the same as deciding.",
+      "marks": []
+     }
+    ]
+   }
+  ]
+ }
+]

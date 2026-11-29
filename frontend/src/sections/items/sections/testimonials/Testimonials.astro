@@ -1,0 +1,108 @@
+---
+// Testimonials (item.json): customers' words with their name, role and photo; one large quote (single) or cards (grid).
+import Avatar from '../../../parts/avatar/Avatar.astro';
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { cn } from '../../../recipes/cn';
+import { closed, quoted, testimonialsClasses } from './shared';
+import { TESTIMONIALS_DEFAULTS, type TestimonialsContent } from './types';
+
+export interface Props extends TestimonialsContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, quotes, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? TESTIMONIALS_DEFAULTS.variant;
+const c = testimonialsClasses(v);
+const hid = heading ? headingId(heading, id) : undefined;
+const shown = v === 'single' ? quotes.slice(0, 1) : v === 'lead' ? quotes.slice(0, 3) : quotes;
+const [first, ...pair] = shown;
+---
+
+<section
+  id={id}
+  data-section="testimonials"
+  data-variant={v}
+  data-tone={toneAttr(tone)}
+  data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined}
+  aria-labelledby={hid}
+  aria-label={hid ? undefined : 'What customers say'}
+  class={cn(c.root, className)}
+>
+  <div class={c.inner}>
+    {heading && hid ? <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={v === 'lead' ? 'split' : 'center'} /> : null}
+    {
+      v === 'lead' ? (
+        <Fragment>
+          <figure class={c.leadFigure}>
+            <blockquote class={c.leadQuote}>
+              <p><span class={c.hang}>“</span>{closed(first.quote)}</p>
+            </blockquote>
+            <figcaption class={c.leadCaption}>
+              <Avatar name={first.name} image={first.avatar} shape="tile" />
+              <span class={c.who}>
+                <span class={c.name}>{first.name}</span>
+                {first.role ? <span class={c.role}>{first.role}</span> : null}
+              </span>
+            </figcaption>
+          </figure>
+          {pair.length ? (
+            <ul role="list" class={c.pair}>
+              {pair.map((q) => (
+                <li>
+                  <figure class={c.pairFigure}>
+                    <blockquote class={c.pairQuote}>
+                      <p><span class={c.hang}>“</span>{closed(q.quote)}</p>
+                    </blockquote>
+                    <figcaption class={c.leadCaption}>
+                      <Avatar name={q.name} image={q.avatar} shape="tile" />
+                      <span class={c.who}>
+                        <span class={c.name}>{q.name}</span>
+                        {q.role ? <span class={c.role}>{q.role}</span> : null}
+                      </span>
+                    </figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </Fragment>
+      ) : v === 'single' ? (
+        shown.map((q) => (
+          <figure class={c.single}>
+            <blockquote>
+              <p class={c.bigQuote}>{quoted(q.quote)}</p>
+            </blockquote>
+            <figcaption class={c.caption}>
+              <Avatar name={q.name} image={q.avatar} size={c.size} />
+              <span class={c.who}>
+                <span class={c.name}>{q.name}</span>
+                {q.role ? <span class={c.role}>{q.role}</span> : null}
+              </span>
+            </figcaption>
+          </figure>
+        ))
+      ) : (
+        <ul role="list" class={c.grid}>
+          {shown.map((q) => (
+            <li>
+              <figure class={c.card}>
+                <blockquote>
+                  <p class={c.quote}>{quoted(q.quote)}</p>
+                </blockquote>
+                <figcaption class={c.caption}>
+                  <Avatar name={q.name} image={q.avatar} size={c.size} />
+                  <span class={c.who}>
+                    <span class={c.name}>{q.name}</span>
+                    {q.role ? <span class={c.role}>{q.role}</span> : null}
+                  </span>
+                </figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+  </div>
+</section>

@@ -1,0 +1,37 @@
+---
+// One comparison row of the table (Pricing.astro): the feature as the row header, then one value per plan, in plan
+// order. yes and no draw an icon with a text alternative, anything else is text.
+import Icon from '../../../parts/icon/Icon.astro';
+import { cellKind, type pricingClasses } from './shared';
+import type { PricingPlan, PricingRow } from './types';
+
+interface Props {
+  row: PricingRow;
+  plans: PricingPlan[];
+  c: ReturnType<typeof pricingClasses>;
+}
+const { row, plans, c } = Astro.props;
+---
+
+<tr class={c.tr}>
+  <th scope="row" class={c.rowHead}>
+    {row.label}
+  </th>
+  {
+    plans.map((plan, i) => {
+      const value = row.values[i] ?? 'no';
+      const kind = cellKind(value);
+      return (
+        <td class={c.cell(plan)}>
+          {kind === 'yes' ? (
+            <Icon name="check" size={20} label="Included" class={c.yes} />
+          ) : kind === 'no' ? (
+            <Icon name="minus" size={20} label="Not included" class={c.no} />
+          ) : (
+            value
+          )}
+        </td>
+      );
+    })
+  }
+</tr>

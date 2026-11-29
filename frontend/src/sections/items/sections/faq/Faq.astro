@@ -1,0 +1,81 @@
+---
+// FAQ (item.json): questions with short answers; folded away under the heading (stacked) or beside it (split), or all
+// open in two columns (grid). FAQPage JSON-LD for the page head: json-ld.ts.
+import Icon from '../../../parts/icon/Icon.astro';
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { paragraphs } from '../../../parts/text';
+import { cn } from '../../../recipes/cn';
+import { faqClasses } from './shared';
+import { FAQ_DEFAULTS, type FaqContent } from './types';
+
+export interface Props extends FaqContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, items, link, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? FAQ_DEFAULTS.variant;
+const c = faqClasses(v);
+const hid = headingId(heading, id);
+---
+
+<section id={id} data-section="faq" data-variant={v} data-tone={toneAttr(tone)} data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined} aria-labelledby={hid} class={cn(c.root, className)}>
+  <div class={c.inner}>
+    <div class={c.head}>
+      <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={v === 'split' ? 'start' : 'center'} />
+      {
+        v === 'split' && link ? (
+          <p class={c.more}>
+            <a href={link.href} class={c.link}>
+              {link.label}
+              <Icon name="arrow-right" size={16} />
+            </a>
+          </p>
+        ) : null
+      }
+    </div>
+    {
+      v === 'grid' ? (
+        <dl class={c.grid}>
+          {items.map((item) => (
+            <div class={c.item}>
+              <dt class={c.question}>{item.question}</dt>
+              <dd class={c.gridAnswer}>
+                {paragraphs(item.answer).map((p) => (
+                  <p>{p}</p>
+                ))}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      ) : (
+        <div class={c.list}>
+          {items.map((item) => (
+            <details class={c.details}>
+              <summary class={c.summary}>
+                {item.question}
+                <Icon name="chevron-down" size={20} class={c.chevron} />
+              </summary>
+              <div class={c.answer}>
+                {paragraphs(item.answer).map((p) => (
+                  <p>{p}</p>
+                ))}
+              </div>
+            </details>
+          ))}
+        </div>
+      )
+    }
+    {
+      v !== 'split' && link ? (
+        <p class={c.more}>
+          <a href={link.href} class={c.link}>
+            {link.label}
+            <Icon name="arrow-right" size={16} />
+          </a>
+        </p>
+      ) : null
+    }
+  </div>
+</section>

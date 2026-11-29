@@ -1,0 +1,42 @@
+{
+  "note": "Vendored copy of the themes.dev section library (native Astro components, generated Sanity queries). Edit freely; your changes are yours.",
+  "library": "758bbc3",
+  "sections": [
+    "announcement",
+    "content",
+    "cta",
+    "faq",
+    "features",
+    "footer",
+    "header",
+    "hero",
+    "logos",
+    "media",
+    "newsletter",
+    "page-header",
+    "posts",
+    "pricing",
+    "split",
+    "stats",
+    "steps",
+    "team",
+    "testimonials"
+  ],
+  "parts": [
+    "actions",
+    "avatar",
+    "brand",
+    "breadcrumbs",
+    "code-window",
+    "copy",
+    "effects",
+    "field",
+    "icon",
+    "image",
+    "pagination",
+    "rich-text",
+    "section-head",
+    "seo",
+    "theme-switch"
+  ]
+}

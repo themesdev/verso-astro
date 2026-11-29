@@ -1,0 +1,53 @@
+---
+// Stats (item.json): two to four figures with a label and a line of context; in a row (row) or beside the heading (split).
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { cn } from '../../../recipes/cn';
+import { statsClasses } from './shared';
+import { STATS_DEFAULTS, type StatsContent } from './types';
+
+export interface Props extends StatsContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, stats, note, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? STATS_DEFAULTS.variant;
+const c = statsClasses(v, stats.length, stats.map((s) => s.value));
+const hid = heading ? headingId(heading, id) : undefined;
+---
+
+<section
+  id={id}
+  data-section="stats"
+  data-variant={v}
+  data-tone={toneAttr(tone)}
+  data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined}
+  aria-labelledby={hid}
+  aria-label={hid ? undefined : 'In numbers'}
+  class={cn(c.root, className)}
+>
+  <div class={c.inner}>
+    {
+      heading && hid ? (
+        <div class={c.head}>
+          <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={v === 'split' ? 'start' : v === 'lead' || v === 'band' ? 'split' : 'center'} />
+        </div>
+      ) : null
+    }
+    <div class={c.body}>
+      <dl class={c.list}>
+        {
+          stats.map((s, i) => (
+            <div class={c.item}>
+              <dt class={v === 'lead' && i === 0 ? c.leadLabel : c.label}>{s.label}</dt>
+              <dd class={v === 'lead' && i === 0 ? c.leadValue : c.value}>{s.value}</dd>
+              {s.detail ? <dd class={c.detail}>{s.detail}</dd> : null}
+            </div>
+          ))
+        }
+      </dl>
+      {note ? <p class={c.note}>{note}</p> : null}
+    </div>
+  </div>
+</section>

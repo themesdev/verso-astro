@@ -1,0 +1,49 @@
+{
+  "name": "verso-astro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Verso: a free marketing-site template for Astro and Sanity with a page builder, by themes.dev. 19 sections, visual editing, demo content, static on Cloudflare Workers.",
+  "keywords": [
+    "Sanity",
+    "Astro",
+    "page builder",
+    "marketing site",
+    "template",
+    "Tailwind CSS",
+    "visual editing",
+    "Cloudflare Workers"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": "^22.12.0 || >=24.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter verso-astro-frontend --filter verso-studio dev",
+    "dev:astro": "pnpm --filter verso-astro-frontend dev",
+    "dev:studio": "pnpm --filter verso-studio dev",
+    "build": "pnpm --filter verso-astro-frontend build",
+    "preview": "pnpm --filter verso-astro-frontend preview",
+    "seed": "pnpm --filter verso-astro-frontend seed",
+    "check": "pnpm --filter verso-astro-frontend check",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm --filter verso-astro-frontend lint",
+    "test": "pnpm --filter verso-astro-frontend test",
+    "validate": "pnpm dlx @sanity/template-validator@3.1.1",
+    "studio:deploy": "pnpm --filter verso-studio deploy",
+    "deploy:cf": "pnpm --filter verso-astro-frontend deploy:cf",
+    "favicon": "pnpm --filter verso-astro-frontend favicon"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "workerd"
+    ],
+    "overrides": {
+      "@sanity/cli": "8.28.0",
+      "@sanity/cli-build": "7.1.1"
+    }
+  }
+}

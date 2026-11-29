@@ -1,0 +1,93 @@
+---
+// Logos (item.json): customer or partner marks in one colour, in a row, a grid of cells or a slow marquee.
+import Icon from '../../../parts/icon/Icon.astro';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { headingId } from '../../../parts/section-head/id';
+import { cn } from '../../../recipes/cn';
+import { MARQUEE_PAUSE_LABEL, logosClasses, marqueeStyleAttr, maskStyleAttr } from './shared';
+import { LOGOS_DEFAULTS, type LogosContent } from './types';
+
+export interface Props extends LogosContent {
+  id?: string;
+  class?: string;
+}
+const { heading, logos, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? LOGOS_DEFAULTS.variant;
+const c = logosClasses(v);
+const hid = heading ? headingId(heading, id) : undefined;
+---
+
+<section
+  id={id}
+  data-section="logos"
+  data-variant={v}
+  data-tone={toneAttr(tone)}
+  data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined}
+  aria-labelledby={hid}
+  aria-label={hid ? undefined : 'Customers'}
+  class={cn(c.root, className)}
+>
+  <div class={c.inner}>
+    {
+      v === 'marquee' ? (
+        <>
+          <div class={c.head}>
+            {heading ? <p id={hid} class={c.caption}>{heading}</p> : null}
+            <button type="button" class={c.pause} aria-pressed="false" data-marquee-pause>
+              <span class="sr-only">{MARQUEE_PAUSE_LABEL}</span>
+              <Icon name="pause" size={16} class={c.pauseIcon} />
+              <Icon name="play" size={16} class={c.playIcon} />
+            </button>
+          </div>
+          <div class="s-marquee" style={marqueeStyleAttr(logos.length)}>
+            <div class="s-marquee-rail">
+              {[false, true].map((clone) => (
+                <ul role="list" class={cn(c.list(logos.length), clone && c.clone)} aria-hidden={clone ? 'true' : undefined} inert={clone} data-marquee-clone={clone ? '' : undefined}>
+                  {logos.map((logo) => (
+                    <li class={c.item(logos.length)}>
+                      {logo.href ? (
+                        <a href={logo.href} class={c.link} aria-label={logo.name}>
+                          <span class={c.mark} style={maskStyleAttr(logo.image, logo.scale)} aria-hidden="true" />
+                        </a>
+                      ) : (
+                        <span class={c.mark} style={maskStyleAttr(logo.image, logo.scale)} role="img" aria-label={logo.name} />
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          </div>
+        </>
+      ) : (
+        <>
+          {heading ? <p id={hid} class={c.caption}>{heading}</p> : null}
+          <ul role="list" class={c.list(logos.length)}>
+            {logos.map((logo) => (
+              <li class={c.item(logos.length)}>
+                {logo.href ? (
+                  <a href={logo.href} class={c.link} aria-label={logo.name}>
+                    <span class={c.mark} style={maskStyleAttr(logo.image, logo.scale)} aria-hidden="true" />
+                  </a>
+                ) : (
+                  <span class={c.mark} style={maskStyleAttr(logo.image, logo.scale)} role="img" aria-label={logo.name} />
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+  </div>
+</section>
+
+<script>
+  // marquee: the pause button stops and restarts the rail (WCAG 2.2.2); hover and keyboard focus pause it too (CSS).
+  document.addEventListener('click', (e) => {
+    const button = (e.target as Element).closest('[data-marquee-pause]');
+    if (!button) return;
+    const paused = button.getAttribute('aria-pressed') !== 'true';
+    button.setAttribute('aria-pressed', String(paused));
+    button.closest('[data-section="logos"]')?.toggleAttribute('data-paused', paused);
+  });
+</script>

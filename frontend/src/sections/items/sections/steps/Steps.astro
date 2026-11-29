@@ -1,0 +1,81 @@
+---
+// Steps (item.json): how it works in numbered steps; side by side in a row, or down a line beside an image.
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { cn } from '../../../recipes/cn';
+import { barStyle, laneStyle, stepsClasses, trackSpans } from './shared';
+import { STEPS_DEFAULTS, type StepsContent } from './types';
+import { srcsetAttrs } from '../../../parts/image/responsive';
+
+export interface Props extends StepsContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, steps, image, units, unitLabel, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? STEPS_DEFAULTS.variant;
+const img = v === 'vertical' ? image : null;
+const c = stepsClasses(v, steps.length, !!img);
+const hid = headingId(heading, id);
+const row = v === 'row';
+const axis = units ?? STEPS_DEFAULTS.units;
+const unit = unitLabel ?? STEPS_DEFAULTS.unitLabel;
+const spans = trackSpans(steps, axis);
+---
+
+<section id={id} data-section="steps" data-variant={v} data-tone={toneAttr(tone)} data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined} aria-labelledby={hid} class={cn(c.root, className)}>
+  <div class={c.inner}>
+    <div class={c.text}>
+      <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={row ? 'center' : v === 'track' ? 'split' : 'start'} />
+      {
+        v === 'track' ? (
+          <div>
+            <div class={c.axis} aria-hidden="true">
+              <div class={c.ticks} style={laneStyle(axis)}>
+                {Array.from({ length: axis }, (_, i) => <span class={c.tick}>{i + 1}</span>)}
+              </div>
+            </div>
+            <ol role="list" class={c.trackList}>
+              {steps.map((s, i) => (
+                <li class={c.trackRow}>
+                  <div class={c.trackText}>
+                    <p class={c.span}>{spans[i].length > 1 ? `${unit} ${spans[i].start}–${spans[i].end}` : `${unit} ${spans[i].start}`}</p>
+                    <h3 class={c.title}>{s.title}</h3>
+                    <p class={c.text2}>{s.text}</p>
+                  </div>
+                  <div class={c.lane} style={laneStyle(axis)} aria-hidden="true">
+                    <span class={c.bar} style={barStyle(spans[i])} />
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ) : (
+      <ol role="list" class={c.list}>
+        {
+          steps.map((s, i) => (
+            <li class={c.item}>
+              <div class={c.marker} aria-hidden="true">
+                <span class={c.number}>{i + 1}</span>
+                {i < steps.length - 1 ? <span class={c.line} /> : null}
+              </div>
+              <div class={c.body}>
+                <h3 class={c.title}>{s.title}</h3>
+                <p class={c.text2}>{s.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+        )
+      }
+    </div>
+    {
+      img ? (
+        <div class={c.figure}>
+          <img src={img.src} {...srcsetAttrs(img, 'half')} alt={img.alt} width={img.width} height={img.height} class={c.image} loading="lazy" decoding="async" />
+        </div>
+      ) : null
+    }
+  </div>
+</section>

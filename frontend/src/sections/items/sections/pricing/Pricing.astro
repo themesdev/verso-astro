@@ -1,0 +1,189 @@
+---
+// Pricing (item.json): the plans with their price, button and what they include; as cards, as rows or as a comparison
+// table. A monthly/yearly switch (a checkbox, no script) shows when a plan has a yearly price; defaultPeriod yearly
+// renders it checked, so the yearly prices show first without a script.
+import Icon from '../../../parts/icon/Icon.astro';
+import SectionHead from '../../../parts/section-head/SectionHead.astro';
+import { headingId } from '../../../parts/section-head/id';
+import { spacingAttr, toneAttr } from '../../../parts/kinds';
+import { cn } from '../../../recipes/cn';
+import Price from './Price.astro';
+import Row from './Row.astro';
+import { hasYearly, pricingClasses } from './shared';
+import { PRICING_DEFAULTS, type PricingContent } from './types';
+
+export interface Props extends PricingContent {
+  id?: string;
+  class?: string;
+}
+const { eyebrow, heading, lead, yearlyNote, defaultPeriod, plans, rows, groups, note, variant, tone, spacing, rules, id, class: className } = Astro.props;
+const v = variant ?? PRICING_DEFAULTS.variant;
+const c = pricingClasses(v, plans.length);
+const hid = headingId(heading, id);
+const yearly = hasYearly(plans);
+const savingId = `${hid}-saving`;
+const yearlyFirst = (defaultPeriod ?? PRICING_DEFAULTS.defaultPeriod) === 'yearly';
+---
+
+<section id={id} data-section="pricing" data-variant={v} data-tone={toneAttr(tone)} data-spacing={spacingAttr(spacing)} data-rules={rules ? '' : undefined} aria-labelledby={hid} class={cn(c.root, className)}>
+  <div class={c.inner}>
+    <div class={c.top}>
+      <SectionHead eyebrow={eyebrow} heading={heading} lead={lead} headingId={hid} align={v === 'list' ? 'start' : 'center'} />
+      {
+        yearly ? (
+          <div class={c.billing}>
+            <label class={c.switchLabel}>
+              <span class={c.monthlyWord} aria-hidden="true">Monthly</span>
+              <span class={c.track}>
+                <input type="checkbox" role="switch" class={c.switch} checked={yearlyFirst} aria-describedby={yearlyNote ? savingId : undefined} />
+                <span class={c.knob} />
+              </span>
+              <span class={c.yearlyWord}>Yearly</span>
+            </label>
+            {yearlyNote ? <span id={savingId} class={c.saving}>{yearlyNote}</span> : null}
+          </div>
+        ) : null
+      }
+    </div>
+
+    {
+      v === 'cards' ? (
+        <ul role="list" class={c.cards}>
+          {plans.map((plan) => (
+            <li class={c.card(plan)}>
+              <div class={c.planHead}>
+                <div class={c.nameRow}>
+                  <h3 class={c.name}>{plan.name}</h3>
+                  {plan.badge ? <span class={c.badge}>{plan.badge}</span> : null}
+                </div>
+                {plan.description ? <p class={c.description}>{plan.description}</p> : null}
+              </div>
+              <Price plan={plan} c={c} />
+              <a href={plan.action.href} class={c.cardAction(plan)}>
+                {plan.action.label}
+                <span class="sr-only">{`, ${plan.name}`}</span>
+              </a>
+              {plan.features?.length ? (
+                <ul role="list" class={c.features}>
+                  {plan.features.map((f) => (
+                    <li class={c.feature}>
+                      <Icon name="check" size={16} class={c.check} />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <div />
+              )}
+            </li>
+          ))}
+        </ul>
+      ) : null
+    }
+
+    {
+      v === 'list' ? (
+        <ul role="list" class={c.rows}>
+          {plans.map((plan) => (
+            <li class={c.row}>
+              <div class={c.rowText}>
+                <div class={c.nameRow}>
+                  <h3 class={c.name}>{plan.name}</h3>
+                  {plan.badge ? <span class={c.badge}>{plan.badge}</span> : null}
+                </div>
+                {plan.description ? <p class={c.description}>{plan.description}</p> : null}
+                {plan.features?.length ? (
+                  <ul role="list" class={c.rowFeatures}>
+                    {plan.features.map((f) => (
+                      <li class={c.feature}>
+                        <Icon name="check" size={16} class={c.check} />
+                        <span>{f}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </div>
+              <div class={c.rowPrice}>
+                <Price plan={plan} c={c} />
+              </div>
+              <a href={plan.action.href} class={c.rowAction(plan)}>
+                {plan.action.label}
+                <span class="sr-only">{`, ${plan.name}`}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : null
+    }
+
+    {
+      v === 'table' ? (
+        <div class={c.region} role="region" aria-labelledby={hid} tabindex="0">
+          <table class={c.table}>
+            <thead>
+              <tr>
+                <td class={c.corner} />
+                {plans.map((plan) => (
+                  <th scope="col" class={c.colHead(plan)}>
+                    <span class={c.planHead}>
+                      <span class={c.nameRow}>
+                        <span class={c.name}>{plan.name}</span>
+                        {plan.badge ? <span class={c.badge}>{plan.badge}</span> : null}
+                      </span>
+                      {plan.description ? <span class={c.colDescription}>{plan.description}</span> : null}
+                    </span>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class={c.rowHead}>
+                  <span class="sr-only">Price</span>
+                </th>
+                {plans.map((plan) => (
+                  <td class={c.priceCell(plan)}>
+                    <Price plan={plan} c={c} />
+                  </td>
+                ))}
+              </tr>
+              <tr>
+                <th scope="row" class={c.rowHead}>
+                  <span class="sr-only">Plan</span>
+                </th>
+                {plans.map((plan) => (
+                  <td class={c.actionCell(plan)}>
+                    <a href={plan.action.href} class={c.tableAction(plan)}>
+                      {plan.action.label}
+                      <span class="sr-only">{`, ${plan.name}`}</span>
+                    </a>
+                  </td>
+                ))}
+              </tr>
+              {(rows ?? []).map((row) => (
+                <Row row={row} plans={plans} c={c} />
+              ))}
+            </tbody>
+            {(groups ?? []).map((group) => (
+              <tbody>
+                <tr class={c.groupRow}>
+                  <th scope="rowgroup" class={c.groupHead}>
+                    {group.title}
+                  </th>
+                  {plans.map((plan) => (
+                    <td class={c.groupCell(plan)} />
+                  ))}
+                </tr>
+                {group.rows.map((row) => (
+                  <Row row={row} plans={plans} c={c} />
+                ))}
+              </tbody>
+            ))}
+          </table>
+        </div>
+      ) : null
+    }
+
+    {note ? <p class={c.note}>{note}</p> : null}
+  </div>
+</section>

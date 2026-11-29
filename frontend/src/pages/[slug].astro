@@ -1,0 +1,21 @@
+---
+// Every page document made in the Studio, at /<slug>/: add a page there, give it a slug, publish, and the next build
+// has it. The home page (slug "home") is at / (src/pages/index.astro) and the blog page (slug "blog") at /blog/.
+// A slug that one of the site's own routes already uses (privacy, thanks) is left to that route.
+import CmsView from '../views/CmsView.astro';
+import { getPageSlugs } from '../lib/content';
+import { loadCmsPage } from '../lib/views';
+
+export async function getStaticPaths() {
+  // getStaticPaths runs on its own, before the rest of this file: everything it needs lives inside it.
+  const RESERVED = new Set(['home', 'blog', 'privacy', 'thanks', 'preview', 'api', 'og']);
+  const slugs = await getPageSlugs();
+  return slugs.filter((slug) => /^[a-z0-9][a-z0-9-]*$/.test(slug) && !RESERVED.has(slug)).map((slug) => ({ params: { slug } }));
+}
+
+const { slug } = Astro.params as { slug: string };
+const data = await loadCmsPage(slug);
+if (!data) throw new Error(`No page with the slug "${slug}".`);
+---
+
+<CmsView data={data} path={`/${slug}/`} />
