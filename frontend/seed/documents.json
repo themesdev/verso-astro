@@ -146,7 +146,7 @@
   }
  },
  {
-  "_id": "page.home",
+  "_id": "page-home",
   "_type": "page",
   "title": "Fernway: appointment scheduling for small clinics",
   "slug": {
@@ -476,7 +476,7 @@
   ]
  },
  {
-  "_id": "page.features",
+  "_id": "page-features",
   "_type": "page",
   "title": "Features",
   "slug": {
@@ -637,7 +637,7 @@
   ]
  },
  {
-  "_id": "page.pricing",
+  "_id": "page-pricing",
   "_type": "page",
   "title": "Pricing",
   "slug": {
@@ -798,7 +798,7 @@
   ]
  },
  {
-  "_id": "page.about",
+  "_id": "page-about",
   "_type": "page",
   "title": "About",
   "slug": {
@@ -964,7 +964,7 @@
   ]
  },
  {
-  "_id": "page.blog",
+  "_id": "page-blog",
   "_type": "page",
   "title": "Blog",
   "slug": {
@@ -1003,7 +1003,7 @@
   ]
  },
  {
-  "_id": "post.a-field-guide-to-naming-things",
+  "_id": "post-a-field-guide-to-naming-things",
   "_type": "post",
   "title": "A field guide to naming things",
   "slug": {
@@ -1299,7 +1299,7 @@
   ]
  },
  {
-  "_id": "post.the-case-for-a-slower-inbox",
+  "_id": "post-the-case-for-a-slower-inbox",
   "_type": "post",
   "title": "The case for a slower inbox",
   "slug": {
@@ -1588,7 +1588,7 @@
   ]
  },
  {
-  "_id": "post.writing-a-changelog-people-read",
+  "_id": "post-writing-a-changelog-people-read",
   "_type": "post",
   "title": "Writing a changelog people read",
   "slug": {
@@ -1869,7 +1869,7 @@
   ]
  },
  {
-  "_id": "post.why-we-stopped-keeping-a-roadmap",
+  "_id": "post-why-we-stopped-keeping-a-roadmap",
   "_type": "post",
   "title": "Why we stopped keeping a roadmap",
   "slug": {

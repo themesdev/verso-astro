@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.2 (2026-12-26)
+
+- **Demo content the site can read.** The demo documents had a dot in their id (`page.home`), and Sanity shows such a
+  document only to someone signed in. They now have a hyphen (`page-home`). Imported the demo content before? See README
+  › Set up Sanity. To upgrade, copy `frontend/seed/` and `frontend/scripts/seed.mjs`.
+
 ## 1.1.1 (2026-11-29)
 
 Demo content: the About page's split section no longer contradicts itself (a day a month, not two).
